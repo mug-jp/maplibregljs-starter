@@ -1,6 +1,6 @@
 {
   "name": "maplibregljs-starter",
-  "version": "6.22.0.2",
+  "version": "6.22.0.3",
   "private": true,
   "description": "",
   "scripts": {
@@ -21,7 +21,7 @@
     "@playwright/test": "^1.63.0",
     "@types/node": "^24.19.2",
     "prettier": "^3.9.10",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "^8.4.4"
   },
   "dependencies": {
