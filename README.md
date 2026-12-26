@@ -3,7 +3,7 @@
 ![README02](img/README02.png)
 
 Start MapLibre GL JS easily.  
-- [MapLibre GL JS v6.22.0](https://maplibre.org)  
+- [MapLibre GL JS v6.23.0](https://maplibre.org)  
 - [TypeScript v7.1.2](https://www.typescriptlang.org)  
 - [Vite v8.4.4](https://vitejs.dev)  
 - node v24.21.0
@@ -64,7 +64,7 @@ Copyright (c) 2023-2026 MapLibre User Group Japan
 ![README02](img/README02.png)
 
 MapLibre GL JSを手軽に始める
-- [MapLibre GL JS v6.22.0](https://maplibre.org)  
+- [MapLibre GL JS v6.23.0](https://maplibre.org)  
 - [TypeScript v7.1.2](https://www.typescriptlang.org)  
 - [Vite v8.4.4](https://vitejs.dev)  
 - node v24.21.0
